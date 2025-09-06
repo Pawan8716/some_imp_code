@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/pawan/Desktop/Code/prog/C++/Imp_code",
+      "program": "/Users/pawan/Desktop/Code/prog/C++/Imp_code/build/Debug/outDebug"
+    }
+  ]
+}
